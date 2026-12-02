@@ -4,6 +4,6 @@ dependencies:
   version: 3.2.2
 - name: gotenberg
   repository: https://maikumori.github.io/helm-charts
-  version: 1.31.0
-digest: sha256:511dc3be0dc841e75071ea3227d68aff42830d5c85b528cc616e5b4312dc6eab
-generated: "2026-11-23T06:22:48.916807442Z"
+  version: 2.0.0
+digest: sha256:4d3b917223b54579b9bf5b86963ce75a3e54295bc3bf5bc37e29859b6565aab4
+generated: "2026-12-02T03:40:35.204676027Z"
