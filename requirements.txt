@@ -46,7 +46,7 @@ semver==3.2.1
     # via -r requirements.in
 urllib3==2.8.0
     # via requests
-virtualenv==21.15.14
+virtualenv==21.16.0
     # via pre-commit
 wheel==0.48.0
     # via pip-tools
