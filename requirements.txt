@@ -44,7 +44,7 @@ requests==2.34.2
     # via -r requirements.in
 semver==3.2.1
     # via -r requirements.in
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 virtualenv==21.18.1
     # via pre-commit
